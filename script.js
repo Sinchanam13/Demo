@@ -1,4 +1,4 @@
 // script.js
 function showMessage() {
-    document.getElementById("message").innerText = "Hello Sinchana! 🎉";
+    document.getElementById("message").innerText = "Hello Git Workshop! 🎉";
 }
